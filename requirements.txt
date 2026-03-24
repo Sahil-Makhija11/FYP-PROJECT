@@ -1,0 +1,36 @@
+# Web Framework & Tools
+Django==4.2.0
+djangorestframework==3.14.0
+django-cors-headers==4.0.0
+django-celery-beat==2.5.0
+django-celery-results==2.5.0
+djangorestframework-simplejwt==5.2.2
+
+# Async & Workers
+channels==4.0.0
+channels-redis==4.1.0
+celery==5.3.6
+redis==4.5.4
+
+# Database & Cloud
+mysqlclient==2.2.0
+boto3==1.26.87
+django-storages==1.13.2
+python-dotenv==1.0.0
+
+# API Integrations
+PyJWT==2.8.1
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.108.0
+requests==2.31.0
+
+# AI & Audio (Updated for Python 3.11 compatibility)
+PyYAML==6.0.1
+openai-whisper
+pyannote.audio>=3.1.1
+transformers>=4.30.0
+torch>=2.0.0
+torchaudio>=2.0.0
+scikit-learn==1.2.2
